@@ -1,5 +1,7 @@
 # Synthetic Content & Metadata Compliance CLI
 
+[![CI](https://github.com/nazaa-arch/synthetic-content-compliance-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/synthetic-content-compliance-cli/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Zero-dependency Python CLI untuk mengaudit metadata dan penandaan konten sintetis keluaran AI (gambar, audio, video, teks) terhadap ketentuan transparansi **EU AI Act Article 50(2)** (berlaku 2 Desember 2026).
 
 ## Tujuan
